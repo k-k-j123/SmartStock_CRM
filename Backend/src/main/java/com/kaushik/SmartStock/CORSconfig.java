@@ -19,7 +19,8 @@ public class CORSconfig {
                                 "http://127.0.0.1:*",
                                 "http://10.*:*",
                                 "http://172.*:*",
-                                "http://192.168.*:*")
+                                "http://192.168.*:*",
+                                "https://*.netlify.app")
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
             }

@@ -1,0 +1,13 @@
+[build]
+  base = "Frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# React Router: send all unknown paths to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

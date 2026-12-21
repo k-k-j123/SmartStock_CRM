@@ -2,6 +2,10 @@
 
 SmartStock CRM is a full-stack inventory and customer relationship management app for small retail workflows. It combines product and customer management, sales tracking, low-stock monitoring, customer purchase history, email outreach, search, and analytics.
 
+## Demo
+
+https://github.com/user-attachments/assets/e5402825-cd2d-40d7-8ef9-b58884610d13
+
 ## Project Structure
 
 ```text
